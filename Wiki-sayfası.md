@@ -1,0 +1,1 @@
+[[text](url)](https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Kavram_Proqram/deneme_tahtas%C4%B1)
