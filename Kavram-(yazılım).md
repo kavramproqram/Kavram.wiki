@@ -1,1 +1,0 @@
-[text](url)https://github.com/kavramproqram/Kavram/blob/main/README.md
