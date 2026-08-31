@@ -1,9 +1,0 @@
-![alt](url)
-<img width="1366" height="768" alt="spere editore" src="https://github.com/user-attachments/assets/96fa4a88-8820-4a60-b200-f4b844d05d27" />
-
-Kavram proqramının giriş ekranının kullanımı
-basit bir örnek bu dosyaların hepsini şifreliyerek olduğu gibi arşivleye ve çalışma arkadaşınıza ata bilrsiniz .
-Proqram açık kaynak ve ücretsizdir .
-Yeni bir proqram hatalarla karşılaşırsanız , lütfen bildirin .
-not : sadece linux x11 de test edildi 
-başak sistemler için destek yakın zamanda gelicektir.
